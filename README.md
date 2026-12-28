@@ -1,3 +1,11 @@
+# Reproductor musical · Proyecto académico
+
+An academic web music-player prototype investigating the architecture of a music service using Vue, Django and SQLite. Its current implementation is centralized.
+
+![Categoría](https://img.shields.io/badge/categoría-Sistemas%20distribuidos-059669?style=flat-square) ![Tecnología](https://img.shields.io/badge/tecnología-Vue%20%7C%20Django-059669?style=flat-square)
+
+---
+
 # 🎵 Spotify Clone
 
 ## 📋 Descripción del Proyecto
